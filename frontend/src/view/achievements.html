@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Undertale Achievements</title>
+    <link rel="stylesheet" href="../css/menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'VT323', monospace; 
+            background: black;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .achievements-container {
+            border: 4px solid white;
+            padding: 20px;
+            background: black;
+            width: 600px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+        }
+        .achievements-list {
+            max-height: 400px;
+            overflow-y: auto;
+            margin: 20px 0;
+            padding-right: 10px;
+        }
+        .achievements-list::-webkit-scrollbar {
+            width: 8px;
+        }
+        .achievements-list::-webkit-scrollbar-thumb {
+            background: white;
+        }
+        .achievement-card {
+            border: 2px solid #333;
+            margin: 10px 0;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: all 0.3s;
+            background: #050505;
+        }
+        .achievement-card.unlocked {
+            border-color: #ffff00;
+            background: #111;
+            box-shadow: inset 0 0 10px rgba(255, 255, 0, 0.1);
+        }
+        .achievement-info {
+            text-align: left;
+        }
+        .achievement-name {
+            font-size: 24px;
+            color: #555;
+            text-transform: uppercase;
+        }
+        .unlocked .achievement-name {
+            color: #ffff00;
+        }
+        .achievement-desc {
+            font-size: 18px;
+            color: #444;
+        }
+        .unlocked .achievement-desc {
+            color: white;
+        }
+        .status-icon {
+            font-size: 30px;
+            color: #222;
+        }
+        .unlocked .status-icon {
+            color: #ffff00;
+            text-shadow: 0 0 5px #ffff00;
+        }
+        #player-id {
+            color: #00ccff;
+            margin-bottom: 20px;
+            font-size: 24px;
+            letter-spacing: 2px;
+        }
+        .game-title {
+            font-size: 48px;
+            margin: 0;
+            color: white;
+        }
+        .menu-btn {
+            background: black;
+            color: white;
+            border: 2px solid white;
+            padding: 10px 30px;
+            font-family: 'VT323', monospace;
+            font-size: 24px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .menu-btn:hover {
+            background: white;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="achievements-container">
+        <h1 class="game-title">ACHIEVEMENT</h1>
+        <div id="player-id">PLAYER ID: Loading...</div>
+
+        <div class="achievements-list">
+            <div id="sans-ach" class="achievement-card">
+                <div class="achievement-info">
+                    <div class="achievement-name">The Comedian's End</div>
+                    <div class="achievement-desc">Defeated Sans in Free Play.</div>
+                </div>
+                <div class="status-icon">★</div>
+            </div>
+
+            <div id="papyrus-ach" class="achievement-card">
+                <div class="achievement-info">
+                    <div class="achievement-name">Cool Skeleton</div>
+                    <div class="achievement-desc">Defeated Papyrus in Free Play.</div>
+                </div>
+                <div class="status-icon">★</div>
+            </div>
+
+            <div id="gaster-ach" class="achievement-card">
+                <div class="achievement-info">
+                    <div class="achievement-name">Entry Number 17</div>
+                    <div class="achievement-desc">Defeated the Man who Speaks in Hands.</div>
+                </div>
+                <div class="status-icon">★</div>
+            </div>
+
+            <div id="no-hit-ach" class="achievement-card">
+                <div class="achievement-info">
+                    <div class="achievement-name">Untouchable</div>
+                    <div class="achievement-desc">Finished a boss with no hits taken.</div>
+                </div>
+                <div class="status-icon">★</div>
+            </div>
+
+            <div id="no-items-ach" class="achievement-card">
+                <div class="achievement-info">
+                    <div class="achievement-name">Hardcore</div>
+                    <div class="achievement-desc">Finished a boss without using any items.</div>
+                </div>
+                <div class="status-icon">★</div>
+            </div>
+
+            <div id="genocide-master-ach" class="achievement-card">
+                <div class="achievement-info">
+                    <div class="achievement-name">GENOCIDE MASTER</div>
+                    <div class="achievement-desc">Killed all three bosses.</div>
+                </div>
+                <div class="status-icon">💀</div>
+            </div>
+        </div>
+
+        <button id="back-btn" class="menu-btn">BACK</button>
+    </div>
+
+    <script src="../Controller/AchievementsController.js" type="module"></script>
+</body>
+</html>

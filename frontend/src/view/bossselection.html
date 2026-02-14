@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Boss Selection</title>
+    <link rel="stylesheet" href="../css/bossselection.css">
+</head>
+<body>
+    <h1>Choose Your Boss</h1>
+
+    <div class="boss-container">
+        
+        <div class="boss-card gaster" >
+            <div class="portrait">
+                <img src="../../assets/myst man/gastericon.png" alt="Gaster">
+            </div>
+            <h2>Gaster</h2>
+            <div class="difficulty">Extreme</div>
+        </div>
+
+        
+        <div class="boss-card sans">
+            <div class="portrait">
+                <img src="../../assets/SansHead/Default/000.png" alt="Sans">
+            </div>
+            <h2>Sans</h2>
+            <div class="difficulty">Hard</div>
+        </div>
+
+        
+        <div class="boss-card papyrus">
+            <div class="portrait">
+                <img src="../../assets/paps/papyrusIcon.png" alt="Papyrus">
+            </div>
+            <h2>Papyrus</h2>
+            <div class="difficulty">Medium</div>
+        </div>
+    </div>
+
+    <button id="back-btn" style="margin-top: 20px; padding: 10px 20px; font-family: inherit; font-size: 20px; cursor: pointer;">Back to Main Menu</button>
+
+    <div id="gaster-msg" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:black; color:white; justify-content:center; align-items:center; font-family: 'Wingdings', 'Webdings', sans-serif; font-size: 50px; flex-direction: column; z-index: 100;">
+        <p>ENTRY NUMBER 17</p>
+        <p>DARK DARKER YET DARKER</p>
+    </div>
+
+    <script src="../Controller/BossSelectionController.js" type="module"></script>
+</body>
+</html>

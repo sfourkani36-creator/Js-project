@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body>
+    <nav>
+        <div class="center"><img src="../../assets/icons/icon.jpeg" alt="Logo" width="400" height="100"></div>
+    </nav>
+ <main>
+  <div >
+    <div>
+      <button onclick="showForm('login')" type="button" id="loginTab">Login</button>
+      <button onclick="showForm('signup')" type="button" id="signupTab">Sign Up</button>
+    </div>
+
+    <form id="log">
+      <h1>Login</h1>
+      <label>Email:</label>
+      <input type="email" id="loginEmail" required>
+      <br>
+      <label>Password:</label>
+      <input type="password" id="loginPassword" required>
+      <br>
+      <div><h2></h2></div>
+      <button type="submit">Login</button>
+    </form>
+
+   
+    <form id="sign" >
+      <h1>Sign Up</h1>
+        <br>   
+      <label>Username:</label>
+      <input type="text" id="signupUsername" required>
+        <br>
+      <label>Email:</label>
+      <input type="email" id="signupEmail" required>
+        <br>
+
+      <label>Password:</label>
+      <input type="password" id="signupPassword" required>
+        <br>
+
+      <label>Confirm Password:</label>
+      <input type="password" id="signupConfirm" required>
+        <br>
+       <div><h2></h2></div>
+       <br>
+      <button type="submit">Create account</button>
+    </form>
+  </div>
+</main>
+<script src="../Controller/Auth.js" type="module"></script>
+</body>
+</html>

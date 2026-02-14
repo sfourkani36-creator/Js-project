@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+body {
+    background-color: black;
+    color: white;
+    font-family: 'VT323', monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 4rem;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    text-shadow: 2px 2px 0px #fff;
+}
+
+.boss-container {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.boss-card {
+    border: 4px solid white;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.1s;
+    position: relative;
+    background-color: black;
+}
+
+.boss-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px white;
+}
+
+/* Character Portraits (CSS Placeholders) */
+.portrait {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+    background-color: #000;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 5rem; /* For the placeholder initial */
+    image-rendering: pixelated;
+}
+
+.gaster .portrait {
+    border-color: #808080; /* Grey for Gaster */
+}
+.sans .portrait {
+    border-color: #00FFFF; /* Cyan for Sans */
+}
+.papyrus .portrait {
+    border-color: #FFA500; /* Orange for Papyrus */
+}
+
+h2 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.difficulty {
+    font-size: 1.2rem;
+    color: #aaa;
+    margin-top: 10px;
+}
+
+/* Soul selection cursor (hidden by default, shown on hover) */
+.boss-card::before {
+    content: '❤';
+    color: red;
+    font-size: 2rem;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -40px;
+    opacity: 0;
+    transition: opacity 0.1s;
+}
+
+.boss-card:hover::before {
+    opacity: 1;
+}

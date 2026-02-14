@@ -1,0 +1,43 @@
+const AssetConfig = {
+    images: {
+        playerHeart: '../../assets/Bad-Time-Simulator-/Animations/PlayerHeart/Default/000.png',
+        sansHead: '../../assets/SansHead/Default/000.png',
+        sansTorso: '../../assets/SansTorso/Default/000.png',
+        sansLegs: '../../assets/SansLegs/Standing/000.png',
+        papyrus: '../../assets/paps/papyrus.png',
+        papyrusIcon: '../../assets/paps/papyrusIcon.png',
+        gaster: '../../assets/myst man/gaster.png',
+        gasterIcon: '../../assets/myst man/gastericon.png',
+        uiFight: '../../assets/UIFight/Default/000.png',
+        uiFightH: '../../assets/UIFight/Highlight/000.png',
+        uiAct: '../../assets/UIAct/Default/000.png',
+        uiActH: '../../assets/UIAct/Highlight/000.png',
+        uiItem: '../../assets/UIItem/Default/000.png',
+        uiItemH: '../../assets/UIItem/Highlight/000.png',
+        uiMercy: '../../assets/UIMercy/Default/000.png',
+        uiMercyH: '../../assets/UIMercy/Highlight/000.png',
+        target: '../../assets/Target/Default/000.png',
+        targetChoice: '../../assets/TargetChoice/Default/000.png',
+        strike0: '../../assets/Strike/Default/000.png',
+        strike1: '../../assets/Strike/Default/001.png',
+        strike2: '../../assets/Strike/Default/002.png',
+        strike3: '../../assets/Strike/Default/003.png',
+        strike4: '../../assets/Strike/Default/004.png',
+        strike5: '../../assets/Strike/Default/005.png',
+        gasterBlaster: '../../assets/GasterBlaster/Default/000.png',
+    },
+    audio: {
+        menuMusic: '../../assets/Bad-Time-Simulator-/Files/menu.mp3',
+        menuCursor: '../../assets/Files/MenuCursor.ogg',
+        menuSelect: '../../assets/Files/MenuSelect.ogg',
+        megalovania: '../../assets/Files/mus_zz_megalovania.ogg',
+        bonetrousle: '../../assets/paps/Bonetrousle.mp3',
+        gasterTheme: '../../assets/myst man/Dark, Darker, Yet Darker (Remix of Gaster\'s Theme).mp3',
+        battleText: '../../assets/Files/BattleText.ogg',
+        ding: '../../assets/Files/Ding.ogg',
+        heartSplit: '../../assets/Files/HeartSplit.ogg',
+        heartShatter: '../../assets/Files/HeartShatter.ogg',
+    }
+};
+
+export default AssetConfig;

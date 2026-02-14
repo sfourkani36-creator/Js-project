@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Undertale Fan Game</title>
+<link rel="stylesheet" href="../css/menu.css">
+<style>
+    .achievements {
+        margin-top: 20px;
+        color: white;
+        text-align: center;
+        border: 1px solid white;
+        padding: 10px;
+        font-family: 'VT323', monospace;
+    }
+    .achievement-item {
+        color: yellow;
+        margin: 5px 0;
+    }
+    #player-id-display {
+        color: #00ccff;
+        margin-bottom: 10px;
+    }
+</style>
+</head>
+
+<body>
+<div class="menu-container">
+
+    <h1 class="game-title">UNDERTALE</h1>
+    <p class="subtitle">Fan Made</p>
+
+    <div id="player-id-display"></div>
+
+    <button id="story-mode" class="menu-btn">
+        STORY MODE
+    </button>
+
+    <button id="freeplay" class="menu-btn">
+        FREE PLAY
+    </button>
+
+    <button id="achievements-btn" class="menu-btn" onclick="location.href='achievements.html'">
+        ACHIEVEMENTS
+    </button>
+
+    <div class="achievements">
+        <h3>ACHIEVEMENTS</h3>
+        <div id="achievement-list">
+            Loading achievements...
+        </div>
+    </div>
+
+<button class="menu-btn exit" onclick="logout()">
+    EXIT
+</button>
+
+</div>
+
+<div id="message-overlay" class="hidden">
+    <div id="message-text"></div>
+</div>
+
+<script src="../Controller/MainMenuController.js" type="module"></script>
+<script>
+function logout() {
+    localStorage.removeItem("user");
+    window.location.href = "auth.html";
+}
+</script>
+</body>
+</html>
